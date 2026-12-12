@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "boatfly",
+  "version": "1.0.0",
+  "name": "BoatFly",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.kindmops.boatfly.BoatFlyClient"]
+  },
+  "mixins": ["boatfly.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "fabric-api": "*"
+  }
+}
